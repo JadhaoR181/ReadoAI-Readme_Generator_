@@ -33,10 +33,9 @@ server/    → Backend (Python + APIs)
 ```
 
 ## 🚀 Deployment
+- 🖥️ **Frontend(Client)**: [https://reado-ai.vercel.app](https://reado-ai.vercel.app)
 
-- **Frontend(Client)**: [https://reado-ai.vercel.app](https://reado-ai.vercel.app)
----
-- **Backend(Server)**: [https://readoai-readme-generator.onrender.com](https://readoai-readme-generator.onrender.com)
+- 🔧 **Backend(Server)**: [https://readoai-readme-generator.onrender.com](https://readoai-readme-generator.onrender.com)
 
 ---
 
